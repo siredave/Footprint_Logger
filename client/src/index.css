@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colors */
+  --color-primary: #154212;
+  --color-primary-container: #2d5a27;
+  --color-primary-fixed: #bcf0ae;
+  
+  --color-secondary: #4b654a;
+  --color-secondary-container: #cdebc8;
+  --color-secondary-fixed: #cdebc8;
+
+  --color-tertiary: #223c49;
+  --color-tertiary-container: #395361;
+
+  --color-surface: #f4fbf4;
+  --color-surface-dim: #d4dcd5;
+  --color-surface-bright: #f4fbf4;
+  --color-surface-container-low: #eef6ee;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container: #e8f0e8;
+  --color-surface-container-high: #e2eae3;
+  --color-surface-container-highest: #dde5dd;
+
+  --color-on-surface: #161d19;
+  --color-on-surface-variant: #42493e;
+  --color-on-primary: #ffffff;
+  --color-on-secondary: #ffffff;
+  --color-on-tertiary: #ffffff;
+  --color-on-secondary-container: #516b4f;
+
+  --color-outline: #72796e;
+  --color-outline-variant: #c2c9bb;
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+
+  /* Typography */
+  --font-headline: "Manrope", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-label: "Inter", sans-serif;
+
+  /* Radii */
+  --radius-default: 1rem;
+  --radius-lg: 2rem;
+  --radius-xl: 3rem;
+
+  /* Elevate */
+  --shadow-ambient: 0 8px 40px rgba(22, 29, 25, 0.06);
+}
+
+@layer base {
+  html, body {
+    @apply bg-surface text-on-surface antialiased;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-headline);
+  }
+}
+
+/* Custom Gradients */
+.bg-litho-gradient {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-container) 100%);
+}
+
+.glass-nav {
+  @apply bg-surface-container-lowest/80 backdrop-blur-xl border-b border-outline-variant/10;
+}
